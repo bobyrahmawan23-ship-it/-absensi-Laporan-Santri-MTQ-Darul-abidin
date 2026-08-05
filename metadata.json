@@ -1,0 +1,6 @@
+{
+  "name": "Absensi & Laporan Santri MTQ Darul Abidin",
+  "description": "Sistem absensi musyrif dan santri per halaqoh MTQ Darul Abidin, rekapitulasi presensi, Laporan Capaian Santri, integrasi WhatsApp, ekspor PDF/Excel/Word, dan dasbor analitik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
